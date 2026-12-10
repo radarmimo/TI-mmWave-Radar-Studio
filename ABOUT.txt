@@ -1,0 +1,8 @@
+DESCRIPTION
+Python-based configuration and visualization application for TI mmWave radar sensors, developed for SPARC radar prototyping.
+
+WEBSITE
+https://radarmimo.com
+
+TOPICS
+ti-mmwave radar python sensor-configuration mmwave-radar
